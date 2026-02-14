@@ -6,6 +6,9 @@ def ejecutar_menu():
     
     while True:
         print("\n--- 🛒 TIENDA EL DUENDE ---")
+
+        print("BIENVENIDO QUE DESEA HACER HOY?")
+        print("----------------------------------")
         print("1. ➕ Añadir producto")
         print("2. 🗑️ Eliminar producto")
         print("3. 📝 Actualizar producto")
@@ -64,10 +67,10 @@ def ejecutar_menu():
                 print("📂 El inventario está vacío.")
 
         elif opcion == "6":
-            print("👋 ¡Gracias por usar el sistema! Saliendo...")
+            print("👋 ¡Gracias por usar el sistema! VUELVA PRONTO Saliendo...")
             break
         else:
-            print("🚫 Opción no válida, intente de nuevo.")
+            print("🚫 Opción no válida, vuelva a intentar")
 
 if __name__ == "__main__":
     ejecutar_menu()
