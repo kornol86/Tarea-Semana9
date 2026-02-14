@@ -5,7 +5,7 @@ def ejecutar_menu():
     mi_inventario = Inventario()
     
     while True:
-        print("\n--- 🛒 TIENDA EL DUENDE ---")
+        print("\n--- 🛒 TIENDA EL DUENDE 🛒 ---")
 
         print("BIENVENIDO QUE DESEA HACER HOY?")
         print("----------------------------------")
